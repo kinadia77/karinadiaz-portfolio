@@ -1,5 +1,63 @@
+:root {
+    --pearl: #f5f3f0;
+    --pearl-bright: #ffffff;
+    --pearl-gray: #e5e5e5;
+    --navy: #182440;
+    --navy-soft: #2a3750;
+    --line: rgba(24, 36, 64, 0.12);
+    --glass: rgba(255, 255, 255, 0.58);
+    --shadow: 0 18px 40px rgba(24, 36, 64, 0.06);
+    --serif: "Libre Baskerville", Baskerville, "Times New Roman", serif;
+    --display: "Libre Baskerville", Baskerville, "Times New Roman", serif;
+    --sans: "Manrope", "Segoe UI", sans-serif;
+    --ui: "Manrope", "Segoe UI", sans-serif;
+    --navy-text: #182440;
+}
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
+html {
+    scroll-behavior: smooth;
+}
 
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--navy);
+    background: var(--pearl);
+    font-family: var(--sans);
+    font-weight: 400;
+    line-height: 1.6;
+}
 
+img {
+    max-width: 100%;
+    display: block;
+}
 
+button,
+a {
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--navy);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
